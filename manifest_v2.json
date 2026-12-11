@@ -10,8 +10,8 @@
       "media/Screenshot_1796480932.png",
       "media/Screenshot_1796481004.png"
     ],
-    "icon": "media/修改内容 (1).png",
-    "cover": "media/按图修改.png",
+    "icon": "media/修改内容.png",
+    "cover": "media/宣传图_3比2.png",
     "author": [
       {
         "name": "gggj",
@@ -19,7 +19,13 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "afdian",
+      "url": "https://ifdian.net/order/create?product_type=1&plan_id=76520d84f56211f182ff525400c8052f&sku=%5B%7B%22sku_id%22%3A%2276548c30f56211f1b9f9525400c8052f%22,%22count%22%3A1%7D%5D&viokrz_ex=0",
+      "icon": "globe"
+    }
+  ],
   "downloads": {
     "xmb10": {
       "version": "1.7.2",
@@ -27,6 +33,11 @@
       "versionCode": 9
     },
     "xmb10nfc": {
+      "version": "1.7.2",
+      "file_name": "downloads/package.rpk",
+      "versionCode": 9
+    },
+    "xmb9": {
       "version": "1.7.2",
       "file_name": "downloads/package.rpk",
       "versionCode": 9
@@ -40,12 +51,9 @@
       "version": "1.7.2",
       "file_name": "downloads/package.rpk",
       "versionCode": 9
-    },
-    "xmb9": {
-      "version": "1.7.2",
-      "file_name": "downloads/package.rpk",
-      "versionCode": 9
     }
   },
-  "ext": {}
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
 }
