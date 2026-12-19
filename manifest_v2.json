@@ -3,15 +3,16 @@
     "id": "com.akirin.dfsearch",
     "restype": "quick_app",
     "name": "三角洲容器搜索模拟器",
-    "description": "小米手环 10 和 11 快应用「三角洲容器搜索模拟器」：抬腕即可查容器爆率、记录出红、收藏图鉴，内含 3 种爆率模式与 10+ 种容器。",
+    "description": "(V1.7 版本更新) 休闲摸鱼，不如搜索一下容器看看运气？\n小米手环 10 和 11 快应用「三角洲容器搜索模拟器」：抬腕即可查容器爆率、记录出红、收藏图鉴，内含 3 种爆率模式与 10+ 种容器。\n支持容器：大保险箱、小保险箱、（从这里开始为付费内容）沙色大保险箱、骇客电脑、服务器、电脑机箱、鸟窝、登山包、高级储物箱、实验服、高级行李箱、手提箱、航空储物箱、野战物资箱、医疗物资堆、医疗包、三角蚌、垃圾桶、收纳盒、快递箱、抽屉柜、旅行袋、藏匿物、放射性储物箱、废料桶、辐射废料箱、工业金属箱、核燃料背包、屏蔽箱、药品保温箱\n\n更新日志：\n\nV1.7\n\n功能\n新增 S12 赛季容器可搜索收集品，例如 “王后” 棋子、中子探测器等\n\n本快应用已属于完结状态，今后非灵感一现不再更新新功能，只会更新新容器和新收集品，望谅解",
     "preview": [
+      "media/8ccf62ed-dd05-4762-8ade-7d65b6e2873c.png",
       "media/Screenshot_1796393114.png",
       "media/Screenshot_1796393146.png",
       "media/Screenshot_1796480932.png",
       "media/Screenshot_1796481004.png"
     ],
     "icon": "media/修改内容.png",
-    "cover": "media/按图修改 (1).png",
+    "cover": "media/宣传图_3比2.png",
     "author": [
       {
         "name": "gggj",
@@ -19,33 +20,32 @@
       }
     ]
   },
-  "links": [
-    {
-      "title": "afdian",
-      "url": "https://ifdian.net/order/create?product_type=1&plan_id=76520d84f56211f182ff525400c8052f&sku=%5B%7B%22sku_id%22%3A%2276548c30f56211f1b9f9525400c8052f%22,%22count%22%3A1%7D%5D&viokrz_ex=0",
-      "icon": "globe"
-    }
-  ],
+  "links": [],
   "downloads": {
+    "xmb11": {
+      "version": "1.7.0",
+      "file_name": "downloads/(手环10,11NFC·debug调试版)_Chaki.rpk",
+      "versionCode": 7
+    },
+    "xmb9p": {
+      "version": "1.7.0",
+      "file_name": "downloads/三角洲搜索模拟器(手环10Pro·debug调试版)_Chaki.rpk",
+      "versionCode": 8
+    },
     "xmb10": {
-      "version": "1.7.2",
-      "file_name": "downloads/package.rpk",
-      "versionCode": 9
+      "version": "1.7.0",
+      "file_name": "downloads/(手环10,11NFC·debug调试版)_Chaki.rpk",
+      "versionCode": 7
     },
     "xmb10nfc": {
-      "version": "1.7.2",
-      "file_name": "downloads/package.rpk",
-      "versionCode": 9
+      "version": "1.7.0",
+      "file_name": "downloads/(手环10,11NFC·debug调试版)_Chaki.rpk",
+      "versionCode": 7
     },
-    "xmb11": {
-      "version": "1.7.2",
-      "file_name": "downloads/package.rpk",
-      "versionCode": 9
-    },
-    "xmb11nfc": {
-      "version": "1.7.2",
-      "file_name": "downloads/package.rpk",
-      "versionCode": 9
+    "xmb10p": {
+      "version": "1.7.0",
+      "file_name": "downloads/三角洲搜索模拟器(手环10Pro·debug调试版)_Chaki.rpk",
+      "versionCode": 8
     }
   },
   "ext": {
