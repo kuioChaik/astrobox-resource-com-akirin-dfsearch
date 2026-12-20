@@ -24,35 +24,31 @@
   "downloads": {
     "xmb11": {
       "version": "1.7.0",
-      "file_name": "downloads/(手环11·debug调试版)_Chaki.rpk",
+      "file_name": "downloads/(手环11·release正式版)_Chaki.rpk",
       "versionCode": 9
     },
     "xmb9p": {
       "version": "1.7.0",
-      "file_name": "downloads/三角洲搜索模拟器(手环10Pro·debug调试版·premium)_Chaki.rpk",
+      "file_name": "downloads/三角洲搜索模拟器(手环10Pro·release正式版·premium)_Chaki.rpk",
       "versionCode": 8
     },
     "xmb10": {
       "version": "1.7.0",
-      "file_name": "downloads/(手环10,11NFC·debug调试版·premium)_Chaki.rpk",
+      "file_name": "downloads/(手环10,11NFC·release正式版·premium)_Chaki.rpk",
       "versionCode": 7
     },
     "xmb10nfc": {
       "version": "1.7.0",
-      "file_name": "downloads/(手环10,11NFC·debug调试版·premium)_Chaki.rpk",
+      "file_name": "downloads/(手环10,11NFC·release正式版·premium)_Chaki.rpk",
       "versionCode": 7
     },
     "xmb10p": {
       "version": "1.7.0",
-      "file_name": "downloads/三角洲搜索模拟器(手环10Pro·debug调试版·premium)_Chaki.rpk",
+      "file_name": "downloads/三角洲搜索模拟器(手环10Pro·release正式版·premium)_Chaki.rpk",
       "versionCode": 8
     }
   },
   "ext": {
-    "forceUpdate": {
-      "version": "1.7.0",
-      "strategy": "silent"
-    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
