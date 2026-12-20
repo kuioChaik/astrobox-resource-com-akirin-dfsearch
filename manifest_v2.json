@@ -49,6 +49,10 @@
     }
   },
   "ext": {
+    "forceUpdate": {
+      "version": "1.7.0",
+      "strategy": "silent"
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
